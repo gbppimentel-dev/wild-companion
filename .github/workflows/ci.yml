@@ -25,7 +25,7 @@ jobs:
       - run: python3 scripts/prepare-test-font.py
       - name: Native callback and page-scope tests
         run: |
-          c++ -std=c++20 -O1 -Wall -Wextra -Werror -Ivendor/eden native-mod/tests/native.cpp -o /tmp/wild-native-tests
+          clang++ -std=c++20 -O1 -Wall -Wextra -Werror -Ivendor/eden native-mod/tests/native.cpp -o /tmp/wild-native-tests
           /tmp/wild-native-tests
       - name: Original BOTW fixtures
         run: python3 scripts/test-upstream.py
