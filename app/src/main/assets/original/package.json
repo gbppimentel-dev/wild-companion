@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "type": "dual-screen-mod",
+ "title_id": "01007EF00011E000",
+ "name": "Breath of the Wild companion",
+ "version": "1.1.0",
+ "min_runtime": 22,
+ "requires_module": true,
+ "module": {
+  "abi": 1,
+  "build_ids": [
+   "8E9978D50BDD20B4C8395A106C27FFDE00000000000000000000000000000000",
+   "CD57B23FA4BBAD65803D9788C01821EE00000000000000000000000000000000"
+  ],
+  "libraries": {
+   "linux-x86_64": {
+    "path": "modules/linux-x86_64/01007EF00011E000.so",
+    "sha256": "002562deff8d869c5329e3a79fbdf3b77749370af0cc0b1b47bb892f96dbd800"
+   },
+   "android-arm64-v8a": {
+    "path": "modules/android-arm64-v8a/01007EF00011E000.so",
+    "sha256": "0d676a7e9a9fe3af595d70e73d5f1f37b658cef28e0501c4000c838c3a9274ee"
+   }
+  }
+ }
+}

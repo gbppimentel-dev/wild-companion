@@ -1,0 +1,35 @@
+{
+  "release": "0.4.0-peanuts.1",
+  "status": "device-tested-preview",
+  "date": "2026-12-02",
+  "configuration": {
+    "device": "AYN Thor",
+    "android": "13",
+    "host": "Peanuts Native 0.1.8",
+    "game": "BOTW 1.6.0"
+  },
+  "checks": {
+    "pinnedInputs": 108,
+    "originalActions": 1096,
+    "originalInteractions": 188,
+    "upstreamFixturesPassed": 85,
+    "nativeCallbacksAndScope": "passed",
+    "panPinchRecenter": "passed",
+    "layersOffOn": "passed",
+    "pinArmDisarm": "passed",
+    "temporaryStampPlaceSelectDelete": "passed; original marker count restored",
+    "actualFastTravel": "arrived at activated Great Plateau Tower",
+    "inventoryQuestAndWeaponRuneGestures": "passed"
+  },
+  "limits": [
+    "tutorial-save hardware coverage",
+    "locked late-game tools not individually tested",
+    "known food healing issue remains",
+    "presented-frame counter does not guarantee physical display latches"
+  ],
+  "runtimeChangesForPublication": false,
+  "publicSourceBuild": "passed; module, manifest and passive reader byte-identical to playtested build",
+  "nativeModuleSha256": "ce7bc772a0420eaae8a3958f20c4e84d5058ca788abba0ba44247de9e65da714",
+  "manifestSha256": "99997f823a8e8fc907070990911da221a3a0cce28aae46f883096fcdb2ec5102",
+  "publicationChanges": "Setup documentation and license notices only; runtime entries unchanged"
+}

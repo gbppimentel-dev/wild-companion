@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Peanuts Native
+    url: https://github.com/igawa6/peanuts-native
+    about: Host/game-import problems unrelated to the companion

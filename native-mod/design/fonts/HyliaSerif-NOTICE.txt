@@ -1,0 +1,9 @@
+Hylia Serif Beta v0.009 — Omni Jacala / Artsy Omni.
+Official source: https://artsyomni.com/hyliaserif
+Official download: https://artsyomni.com/content/2-hyliaserif/download/hyliaserif.zip
+Downloaded 2026-11-26. Fan-made title typeface; not Nintendo's original font.
+Creator redistribution guidance: https://artsyomni.com/hyliaserif/download
+The creator asks redistributors to let them know and encourages downloading
+current releases from the official site. No ownership or OFL license is claimed.
+Used for mod title/heading artwork. The font binary is obtained separately for local builds and is not redistributed in this source publication. The original BOTW
+font remains game-resolved for dynamic UI text. Keep this attribution with art.

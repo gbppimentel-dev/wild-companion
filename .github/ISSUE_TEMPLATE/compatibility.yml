@@ -1,0 +1,23 @@
+name: Compatibility report
+description: Test results for another host, firmware or game build
+title: "[compatibility] "
+body:
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Exact configuration
+      description: Device, firmware, Android, host, companion, game version and build ID if known
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: What was actually tested
+      description: Separate menu visibility from successful in-game actions; include failures and limits.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or sanitized evidence
+      description: Do not upload game files, saves, keys or memory dumps.

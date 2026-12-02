@@ -1,0 +1,31 @@
+name: checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  regression:
+    name: source audit & native regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r requirements-build.txt
+      - run: python3 tests/publication-audit.py
+      - run: python3 scripts/prepare-test-font.py
+      - name: Native callback and page-scope tests
+        run: |
+          c++ -std=c++20 -O1 -Wall -Wextra -Werror -Ivendor/eden native-mod/tests/native.cpp -o /tmp/wild-native-tests
+          /tmp/wild-native-tests
+      - name: Original BOTW fixtures
+        run: python3 scripts/test-upstream.py

@@ -1,0 +1,21 @@
+{
+  "package": "01007EF00011E000-BreathOfTheWild-1.1.0.dsmod.zip",
+  "sha256": "d15996f09ea850fe406d94545d530c61b6bc66680b36efe96578d13367ff998b",
+  "manifestSha256": "1acb7a1afcd2f767bf560d2dbd7b8abe73d809f08f79fb00d0405c008a507ed5",
+  "canvas": [
+    1240,
+    1080
+  ],
+  "pages": [
+    "ready",
+    "inventory",
+    "map",
+    "quest",
+    "trackers",
+    "tracker_map",
+    "recipes",
+    "mainmenu",
+    "loading"
+  ],
+  "assets": 283
+}

@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+*.zip binary
+*.otf binary
+
+# Immutable snapshots keep their original bytes and dependency hashes.
+upstream-companions/** -text
+vendor/eden/** -text
+app/src/main/assets/original/** -text
+baseline/** -text

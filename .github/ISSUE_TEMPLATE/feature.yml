@@ -1,0 +1,15 @@
+name: Feature or UI request
+description: Suggest an improvement
+title: "[feature] "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to improve?
+      description: Describe the behavior or layout, with references if useful.
+    validations:
+      required: true
+  - type: textarea
+    id: preserve
+    attributes:
+      label: Existing controls or behavior to preserve

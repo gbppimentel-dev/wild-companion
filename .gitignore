@@ -1,0 +1,12 @@
+build/
+dist/
+.toolchains/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+native-mod/design/fonts/HyliaSerifBeta-Regular.otf
+native-migration/WildCompanion-Mod-*.zip*
+local.properties
+signing/
+device-private/

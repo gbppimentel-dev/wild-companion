@@ -1,0 +1,17 @@
+{
+  "name": "Wild Companion",
+  "channel": "device-tested-preview",
+  "version": "0.4.0-peanuts.1",
+  "base": {
+    "repository": "https://github.com/igawa6/eden-duo-companions",
+    "commit": "78454189efc13a5f9d59a615fcd4fe46f6cb9b01",
+    "packageVersion": "1.1.0",
+    "license": "GPL-3.0-or-later"
+  },
+  "delivery": {
+    "kind": "dsmod",
+    "asset": "WildCompanion-Mod-0.4.0-peanuts.1.dsmod.zip",
+    "standaloneApk": false
+  },
+  "scope": "Original DS mod foundation; presentation/Home map adapter; original helper/actions/load plans pinned."
+}

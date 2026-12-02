@@ -1,0 +1,428 @@
+[
+  {
+    "test": "botw_armor_fit_test.cpp",
+    "ok": true,
+    "output": "20 armor pairing/default/variant/identity cases passed\n"
+  },
+  {
+    "test": "botw_bridge_test.cpp",
+    "ok": true,
+    "output": "43 host selection scope/identity/publication/cancellation/readback cases passed\n"
+  },
+  {
+    "test": "botw_build_gate_test.cpp",
+    "ok": true,
+    "output": "1.6.0/1.9.0 accepted; unknown/title gates refused; 17 reader entry points refused without guest access\n"
+  },
+  {
+    "test": "botw_champions_test.cpp",
+    "ok": true,
+    "output": "112 Champion live reader/charges/cooldown/race/compaction cases passed\n"
+  },
+  {
+    "test": "botw_consumables_test.cpp",
+    "ok": true,
+    "output": "55 consumable metadata/eligibility/identity/bounds/race cases passed\n"
+  },
+  {
+    "test": "botw_context_test.cpp",
+    "ok": true,
+    "output": "18 context signature/build/bounds/race/stale-output cases passed\n"
+  },
+  {
+    "test": "botw_detail_flow_test.cpp",
+    "ok": true,
+    "output": "6 native well box-model / flow cases passed\n"
+  },
+  {
+    "test": "botw_detail_line_test.cpp",
+    "ok": true,
+    "output": "15 detail line semantic, width, native-metric and overflow cases passed\n"
+  },
+  {
+    "test": "botw_drawn_test.cpp",
+    "ok": true,
+    "output": "22 native draw/sheath identity, bounds, empty-slot and race cases passed\n"
+  },
+  {
+    "test": "botw_effects_test.cpp",
+    "ok": true,
+    "output": "22 active effect layout/sentinel/bounds/merge/format cases passed\n"
+  },
+  {
+    "test": "botw_environment_test.cpp",
+    "ok": true,
+    "output": "64 environment cases passed\n"
+  },
+  {
+    "test": "botw_event_hold_test.cpp",
+    "ok": true,
+    "output": "41 event-hold replay/truth-table/World-event-World/loading/menu/fresh cases passed\n"
+  },
+  {
+    "test": "botw_fixround_a_test.cpp",
+    "ok": true,
+    "output": "37 fix-round-A cases passed\n"
+  },
+  {
+    "test": "botw_fx_curves_test.cpp",
+    "ok": true,
+    "output": "5 native UI curve (fallback/resolve/values/ready marks/publish/probe) cases passed\n"
+  },
+  {
+    "test": "botw_gear_test.cpp",
+    "ok": true,
+    "output": "32 native gear identity/order/bounds/race/closing cases passed\n"
+  },
+  {
+    "test": "botw_heal_advisor_test.cpp",
+    "ok": true,
+    "output": "87 heal advisor ranking/read/hysteresis/page/candidate/publish cases passed\n"
+  },
+  {
+    "test": "botw_heal_bridge_test.cpp",
+    "ok": true,
+    "output": "15 heal advisor bridge cases passed\n"
+  },
+  {
+    "test": "botw_held_selection_detail_test.cpp",
+    "ok": true,
+    "output": "2 held-picker attack/durability row cases passed (finding 5: no held-vs-touch divergence; Master Sword durability exclusion confirmed by design, stat exclusion was wrong and removed)\n"
+  },
+  {
+    "test": "botw_hold_test.cpp",
+    "ok": true,
+    "output": "94 native tray/zero-stock/duplicate/race/gesture cases passed\n"
+  },
+  {
+    "test": "botw_hud_hidden_test.cpp",
+    "ok": true,
+    "output": "native HUD zero/default, shown/hidden edges, detach and missing mailbox passed\n"
+  },
+  {
+    "test": "botw_hud_test.cpp",
+    "ok": true,
+    "output": "164 currency/current-Rune/clock/stamina/noise/context/bounds/race/publication cases passed\n",
+    "hostAdaptation": "Explicit uint64_t in test initializer lists for Darwin ABI; no production changes"
+  },
+  {
+    "test": "botw_inventory_bridge_test.cpp",
+    "ok": true,
+    "output": "312 inventory bridge identity/publication/actor-confirmation cases passed\n"
+  },
+  {
+    "test": "botw_inventory_consume_190_test.cpp",
+    "ok": true,
+    "output": "1.9.0 pause fields, original type refusal and player-job completion checks passed\n"
+  },
+  {
+    "test": "botw_inventory_offsets_test.cpp",
+    "ok": true,
+    "output": "1.9.0 inventory evidence gate, equipment/hold readers and stale identity/race refusal passed\n"
+  },
+  {
+    "test": "botw_inventory_sort_190_test.cpp",
+    "ok": true,
+    "output": "1.9.0 seven-category Sort confirmation and general-tracker access passed\n"
+  },
+  {
+    "test": "botw_inventory_test.cpp",
+    "ok": true,
+    "output": "52 inventory category/duplicate identity/quantity/action cases passed\n"
+  },
+  {
+    "test": "botw_item_status_test.cpp",
+    "ok": true,
+    "output": "448 native item badge/recovery identity, fractions, full and clearing cases passed\n"
+  },
+  {
+    "test": "botw_key_test.cpp",
+    "ok": true,
+    "output": "4011 output-name and tile-name equivalence cases passed\n"
+  },
+  {
+    "test": "botw_layout_fx_test.cpp",
+    "ok": true,
+    "output": "8 native layout animation container/reader/curve/decoder/compositor/fallback cases passed\n"
+  },
+  {
+    "test": "botw_map_190_test.cpp",
+    "ok": true,
+    "output": "1.9 Map roots/classes/panes, markers, saved icons and persistent completion passed\n"
+  },
+  {
+    "test": "botw_map_actions_test.cpp",
+    "ok": true,
+    "output": "84 map snapshot identity/bounds/race/target cases passed\n"
+  },
+  {
+    "test": "botw_map_area_test.cpp",
+    "ok": true,
+    "output": "47 native player area bounds/race/context/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_death_test.cpp",
+    "ok": true,
+    "output": "79 native death identity/source/visibility/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_koroks_test.cpp",
+    "ok": true,
+    "output": "97 Korok discovery/permissions/handles/spoiler/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_labels_test.cpp",
+    "ok": true,
+    "output": "33 map-icon name-label catalog/match/spoiler-gate/publish/wiring/ready-caption cases passed\n"
+  },
+  {
+    "test": "botw_map_landmarks_test.cpp",
+    "ok": true,
+    "output": "70 native shrine/tower bounds/race/progress/context/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_markers_test.cpp",
+    "ok": true,
+    "output": "61 native quest map marker cases passed\n"
+  },
+  {
+    "test": "botw_map_moving_test.cpp",
+    "ok": true,
+    "output": "69 native beast/horse visibility/position/identity/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_names_test.cpp",
+    "ok": true,
+    "output": "62 native map name bounds/identity/discovery/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_page_overlay_test.cpp",
+    "ok": true,
+    "output": "14 map page overlay projection/on-view/edge-clamp cases passed\n"
+  },
+  {
+    "test": "botw_map_pins_test.cpp",
+    "ok": true,
+    "output": "67 native colored pin bounds/presence/race/context cases passed\n"
+  },
+  {
+    "test": "botw_map_places_test.cpp",
+    "ok": true,
+    "output": "62 native place bounds/race/discovery/context/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_regions_test.cpp",
+    "ok": true,
+    "output": "62 native map region identity/bounds/discovery/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_special_test.cpp",
+    "ok": true,
+    "output": "73 special marker identity/activation/position/race/publication cases passed\n"
+  },
+  {
+    "test": "botw_map_test.cpp",
+    "ok": true,
+    "output": "58 map cases passed\n"
+  },
+  {
+    "test": "botw_map_ui_test.cpp",
+    "ok": true,
+    "output": "Map UI guards, marker routing, layers, first-entry scale, epoch cancellation and zero guest reads passed\n"
+  },
+  {
+    "test": "botw_map_view_test.cpp",
+    "ok": true,
+    "output": "71 native minimap turn/cone chain, guard, race, cache, degree and publication cases passed\n"
+  },
+  {
+    "test": "botw_msbt_reflow_test.cpp",
+    "ok": true,
+    "output": "46 checks passed\n"
+  },
+  {
+    "test": "botw_pause_details_test.cpp",
+    "ok": true,
+    "output": "19 native pause temperature, armor replacement, bow multishot and stale-data cases passed\n"
+  },
+  {
+    "test": "botw_player_equipment_test.cpp",
+    "ok": true,
+    "output": "72 attached equipment identity/context/bounds/race cases passed\n"
+  },
+  {
+    "test": "botw_pouch_test.cpp",
+    "ok": true,
+    "output": "11 pouch integrity/build/transition cases passed\n"
+  },
+  {
+    "test": "botw_press_test.cpp",
+    "ok": true,
+    "output": "7 cases\n"
+  },
+  {
+    "test": "botw_quest_190_test.cpp",
+    "ok": true,
+    "output": "1.9 quest identity, DLC shifted version, stable flags and two-part native completion passed\n"
+  },
+  {
+    "test": "botw_quest_bridge_test.cpp",
+    "ok": true,
+    "output": "80 quest action freshness/scope/queue/native-readback cases passed\n"
+  },
+  {
+    "test": "botw_quests_test.cpp",
+    "ok": true,
+    "output": "82 quest cases passed\n"
+  },
+  {
+    "test": "botw_quick_detail_test.cpp",
+    "ok": true,
+    "output": "17 quick detail/native metadata guard cases passed\n"
+  },
+  {
+    "test": "botw_quick_test.cpp",
+    "ok": true,
+    "output": "native quick-selector bounds/race/scope/release/category-transition/pre-held/hidden cases passed\n"
+  },
+  {
+    "test": "botw_ready_190_test.cpp",
+    "ok": true,
+    "output": "1.9.0 Ready values, pane shifts, CDungeon scope and torn/unknown refusal passed\n"
+  },
+  {
+    "test": "botw_ready_extra_160_test.cpp",
+    "ok": true,
+    "output": "1.6 memory-backed effect and thermal timers passed\n"
+  },
+  {
+    "test": "botw_ready_extra_190_test.cpp",
+    "ok": true,
+    "output": "1.9 Champion fields, health, modifier and temperature detail readers passed\n"
+  },
+  {
+    "test": "botw_ready_panes_test.cpp",
+    "ok": true,
+    "output": "20 Ready pane/draw-model/ownership/filter action cases passed\n"
+  },
+  {
+    "test": "botw_ready_pins_test.cpp",
+    "ok": true,
+    "output": "39 ready mark projection, rim, turn, animation and publication cases passed\n"
+  },
+  {
+    "test": "botw_ready_radial_actions_test.cpp",
+    "ok": true,
+    "output": "39 radial action scope/queue/duplicate/close/publication cases passed\n"
+  },
+  {
+    "test": "botw_ready_radial_test.cpp",
+    "ok": true,
+    "output": "1280773 radial input cases passed\n"
+  },
+  {
+    "test": "botw_ready_test.cpp",
+    "ok": true,
+    "output": "durability percent/ready item cases passed\n6 Ready equipment cases passed\n"
+  },
+  {
+    "test": "botw_recent_gear_test.cpp",
+    "ok": true,
+    "output": "64 recent gear instance/history/break/removal cases passed\n"
+  },
+  {
+    "test": "botw_recipes_test.cpp",
+    "ok": true,
+    "output": "3778 recipe assertions passed\n"
+  },
+  {
+    "test": "botw_runes_test.cpp",
+    "ok": true,
+    "output": "28 Rune availability/upgrade/bounds/race/build cases and 5 actor mapping assertions passed\n"
+  },
+  {
+    "test": "botw_saved_map_icons_test.cpp",
+    "ok": true,
+    "output": "96 saved native map icon bounds/race/context/publication cases passed\n"
+  },
+  {
+    "test": "botw_sensor_test.cpp",
+    "ok": true,
+    "output": "86 native sensor animation bounds/race/mode/ramp/context cases passed\n"
+  },
+  {
+    "test": "botw_shortcut_190_test.cpp",
+    "ok": true,
+    "output": "1.9 shortcut states/shift, held gear/runes, DLC/options and native completion passed\n"
+  },
+  {
+    "test": "botw_shrine_compass_test.cpp",
+    "ok": true,
+    "output": "35 shrine compass cases passed\n"
+  },
+  {
+    "test": "botw_sort_test.cpp",
+    "ok": true,
+    "output": "35 native sort request, identity, flags, acknowledgement and blocked-state cases passed\n"
+  },
+  {
+    "test": "botw_states_190_test.cpp",
+    "ok": true,
+    "output": "1.9 scene strings, screen states, native pause tabs and shrine overlay contract passed\n"
+  },
+  {
+    "test": "botw_states_test.cpp",
+    "ok": true,
+    "output": "97 states cases passed\n"
+  },
+  {
+    "test": "botw_temperature_card_test.cpp",
+    "ok": true,
+    "output": "48 temperature danger/latch/clothing plan cases passed\n"
+  },
+  {
+    "test": "botw_temperature_dial_test.cpp",
+    "ok": true,
+    "output": "43 native temperature animation/bounds/race/curve/context cases passed\n"
+  },
+  {
+    "test": "botw_tracker_armor_test.cpp",
+    "ok": true,
+    "output": "1430 armor planner assertions passed\n"
+  },
+  {
+    "test": "botw_tracker_data_test.cpp",
+    "ok": true,
+    "output": "30 tracker data cases passed\n"
+  },
+  {
+    "test": "botw_tracker_flags_test.cpp",
+    "ok": true,
+    "output": "4304 tracker flag reader assertions passed\n"
+  },
+  {
+    "test": "botw_tracker_view_test.cpp",
+    "ok": true,
+    "output": "137 tracker view assertions passed\n"
+  },
+  {
+    "test": "botw_warp_190_test.cpp",
+    "ok": true,
+    "output": "1.9.0 Travel: points, prohibitions, event identity, latch, stale/pending guards passed\n"
+  },
+  {
+    "test": "botw_warp_test.cpp",
+    "ok": true,
+    "output": "124 travel guard/transaction/reader/bridge/controller cases passed\n"
+  },
+  {
+    "test": "botw_world_rune_bridge_test.cpp",
+    "ok": true,
+    "output": "48 World Rune bridge/scope/deferred/native-confirmation cases passed\n"
+  },
+  {
+    "test": "botw_world_runes_test.cpp",
+    "ok": true,
+    "output": "43 World Rune availability/DLC/option/identity/race cases passed\n"
+  }
+]
