@@ -1,6 +1,6 @@
-# setup
+# Setup
 
-## requirements
+## Requirements
 
 - AYN Thor on Android 13 with the existing AYN firmware service.
 - Peanuts Native 0.1.8 and your own prepared BOTW 1.6.0, title `01007EF00011E000`.
@@ -8,7 +8,7 @@
 
 See [compatibility](COMPATIBILITY.md) before using a different combination. Peanuts itself supplies game import/preparation; this repository supplies neither the game nor its system data.
 
-## install or update
+## Install Or Update
 
 1. Back up your save through the host's supported save-management feature. Stop BOTW.
 2. Download the release's `.dsmod.zip` and `.sha256`. On a desktop, verify with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux) and compare the published value.
@@ -18,7 +18,7 @@ See [compatibility](COMPATIBILITY.md) before using a different combination. Pean
 
 The host validates the archive and native module checksum. File imports are shown as **unverified** relative to its online catalog even when you've independently checked the release checksum. A game that has not been prepared must be prepared before playing.
 
-## controls
+## Controls
 
 - Map: drag to pan, pinch to zoom; **Recenter** returns to the current player and default follow zoom. North stays up.
 - **Pins / Stamps**: select a symbol, then tap a location. Choosing an armed symbol again exits placement. Reusing a colored pin moves that pin. Tap an existing marker to inspect/select it; use its delete command when available.
@@ -28,13 +28,13 @@ The host validates the archive and native module checksum. File imports are show
 - Equipment: use the original side thumb controls and short swipes for secondary weapons, arrows and secondary panels.
 - Quest band: swipe vertically to cycle the original available secondary panels. Tap the quest area or **Quest** to open the journal.
 
-## rollback
+## Rollback
 
 Stop BOTW before switching companion versions. Peanuts' companion **Versions** page can retain older versions and offers **Roll back / Switch to** when available. Otherwise reinstall a previously saved compatible package. Restore the companion without overwriting newer save progress.
 
 A catalog update or game rebuild can select the catalog companion again. Recheck the active companion version afterwards. The Cocoon BOTW shortcut only needs to launch the existing Peanuts game; Wild Companion does not require replacing launcher artwork or rebuilding the game.
 
-## troubleshooting
+## Troubleshooting
 
 - No data: load a supported save and leave native menus/cutscenes. Unsupported builds refuse rather than borrowing offsets.
 - Actions unavailable: verify the original helper loaded and the game is in an allowed state. Do not bypass native menu, epoch or freshness checks.

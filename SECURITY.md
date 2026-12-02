@@ -1,4 +1,4 @@
-# security
+# Security
 
 Supported publication: Home Atlas 0.4.0 preview on the configuration in docs/COMPATIBILITY.md.
 

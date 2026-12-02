@@ -1,14 +1,14 @@
-# contributing
+# Contributing
 
 Start with a bug, feature or compatibility report through the issue templates. Include exact device, firmware, host, game and companion versions. Screenshots help; private saves, game dumps, keys and memory snapshots do not belong in issues.
 
-## checks
+## Checks
 
 ```sh
 python3 -m pip install -r requirements-build.txt
 python3 tests/publication-audit.py
 python3 scripts/prepare-test-font.py
-c++ -std=c++20 -O1 -Wall -Wextra -Werror -Ivendor/eden native-mod/tests/native.cpp -o /tmp/wild-native-tests
+clang++ -std=c++20 -O1 -Wall -Wextra -Werror -Ivendor/eden native-mod/tests/native.cpp -o /tmp/wild-native-tests
 /tmp/wild-native-tests
 python3 scripts/test-upstream.py
 ```

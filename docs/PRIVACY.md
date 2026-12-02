@@ -1,4 +1,4 @@
-# privacy & permissions
+# Privacy & Permissions
 
 The installed companion runs locally. It has no companion account, analytics service or online game-data backend. Downloads and game preparation are host functions; this mod is installed as a local file.
 

@@ -1,4 +1,4 @@
-# changelog
+# Changelog
 
 ## 0.4.0-peanuts.1 — 2 December 2026
 

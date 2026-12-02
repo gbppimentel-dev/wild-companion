@@ -1,4 +1,4 @@
-# compatibility
+# Compatibility
 
 | component | device-tested configuration |
 |---|---|
@@ -11,7 +11,7 @@
 
 The original module retains its exact upstream1.6.0/1.9.0 build gates. That is not device validation of this Peanuts flavor on1.9.0. Other host versions, devices, firmware and game builds remain unverified. The Eden build path is retained for development; the first public release ships the Peanuts artifact only.
 
-## reported issues and limits
+## Reported Issues And Limits
 
 - Apples/baked apples consumed through suggestions have an unresolved non-healing report. No speculative health-write fix is installed.
 - Locked late-game rune tools and abilities were not individually exercised on hardware.
