@@ -4,13 +4,13 @@
 [![checks](https://github.com/gbppimentel-dev/wild-companion/actions/workflows/ci.yml/badge.svg)](https://github.com/gbppimentel-dev/wild-companion/actions/workflows/ci.yml)
 [![license: GPL-3.0-or-later](https://img.shields.io/badge/code-GPL--3.0--or--later-blue.svg)](LICENSE)
 
-**a live second-screen companion for Breath of the Wild on AYN Thor**, running through Peanuts Native. Keep the game above and use the lower screen for your map, equipment, runes, quests and progress. Everything runs locally while you play.
+**A live second-screen companion for Breath of the Wild on AYN Thor**, running through Peanuts Native. Keep the game above and use the lower screen for your map, equipment, runes, quests and progress. Everything runs locally while you play.
 
 [download Home Atlas](https://github.com/gbppimentel-dev/wild-companion/releases/tag/v0.4.0-peanuts.1) · [setup](docs/SETUP.md) · [compatibility](docs/COMPATIBILITY.md) · [report a bug](https://github.com/gbppimentel-dev/wild-companion/issues/new/choose)
 
-**current release:** 0.4.0 Home Atlas, a device-tested preview for **BOTW 1.6.0 + Peanuts Native 0.1.8**. Install the `.dsmod.zip` companion package inside Peanuts Native. This release does not use a standalone APK.
+**Current Release:** 0.4.0 Home Atlas, a device-tested preview for **BOTW 1.6.0 + Peanuts Native 0.1.8**. Install the `.dsmod.zip` companion package inside Peanuts Native. This release does not use a standalone APK.
 
-## what it does
+## What It Does
 
 - **one live map on Home:** north-up player tracking, pinch to zoom, drag to pan and a Recenter button that restores live follow. The separate Map tab is gone.
 - **map actions:** inspect discovered destinations, fast-travel through the original guarded helper, toggle layers, and place, select or delete pins and stamps.
@@ -21,7 +21,7 @@
 - **frame-generation FPS:** the header reads Peanuts' measured presented-image counter, including generated frames, rather than estimating it from game FPS. Clock, tracked playtime and passive controller feedback remain visible.
 - **the game HUD stays:** Wild Companion runs alongside BOTW's native interface.
 
-## screenshots
+## Screenshots
 
 Actual device captures from the tutorial save, including the Home Atlas layout and original inventory/quest pages. They may contain progression spoilers. No staged gameplay or invented ownership is shown.
 
@@ -33,7 +33,7 @@ Actual device captures from the tutorial save, including the Home Atlas layout a
 
 [game screen](docs/images/game.png) · [quest page](docs/images/quests.png) · [image notes](docs/SCREENSHOTS.md)
 
-## install
+## Install
 
 1. Prepare your own compatible BOTW **1.6.0** in Peanuts Native and run it once. Close the game before updating its companion.
 2. Download `WildCompanion-Mod-0.4.0-peanuts.1.dsmod.zip` and its checksum from [the release](https://github.com/gbppimentel-dev/wild-companion/releases/tag/v0.4.0-peanuts.1). Keep the archive intact.
@@ -42,7 +42,7 @@ Actual device captures from the tutorial save, including the Home Atlas layout a
 
 A file import may be labelled **unverified** because it was installed outside the built-in catalog. The release supplies a SHA-256 checksum for independent verification. Setup details, backups and rollback are in [setup](docs/SETUP.md).
 
-## compatibility & known limits
+## Compatibility & Known Limits
 
 The tested configuration is **AYN Thor / Android 13 / Peanuts Native 0.1.8 / BOTW 1.6.0**. Original build gates include other upstream builds, but this preview does not certify them. The published package is the Peanuts flavor; don't substitute an old Eden-only package.
 
@@ -50,13 +50,13 @@ The tested configuration is **AYN Thor / Android 13 / Peanuts Native 0.1.8 / BOT
 
 The recorded checks cover the tutorial save. Locked late-game rune tools and abilities were not individually exercised. Displayed physical frame pacing can differ from Peanuts' presented-image FPS; frame generation and a 60 FPS target are host/device settings, not guarantees supplied by this mod. [compatibility](docs/COMPATIBILITY.md) · [validation](docs/VALIDATION.md)
 
-## how it works
+## How It Works
 
 Wild Companion is a presentation fork of [Eden Duo Companions](https://github.com/igawa6/eden-duo-companions), based on its original BOTW mod. The original gameplay module, game-thread helper, actions and load plans stay pinned. A small adapter merges the original map UI into Home while retaining the real context, epoch, entitlement and helper checks.
 
 The passive Thor observer reads controller state and display timing through the existing AYN firmware service. Explicit equip/rune/map/travel actions use the original guarded in-game helper. This project is not wholly read-only. Game resources are resolved from your own installation; game packages, keys, firmware, saves and `Lossless.dll` are not supplied. [architecture](docs/ARCHITECTURE.md) · [privacy](docs/PRIVACY.md)
 
-## building
+## Building
 
 The current project builds an installable DS mod. Configure Android NDK r28c, JDK 21 and Android SDK 36, install Pillow, and obtain the heading font from its creator:
 
@@ -69,7 +69,7 @@ python3 native-migration/build_companion.py
 
 Use the resulting **Peanuts** package. [complete build instructions](docs/BUILDING.md) · [contributing](CONTRIBUTING.md) · [release history](CHANGELOG.md)
 
-## credits & license
+## Credits & License
 
 **Wild Companion presentation:** [gbppimentel-dev](https://github.com/gbppimentel-dev). **Original BOTW companion/backend:** [igawa6 and Eden Duo Companions contributors](https://github.com/igawa6/eden-duo-companions), pinned at `78454189efc13a5f9d59a615fcd4fe46f6cb9b01`. [upstream record](fork.json)
 
@@ -77,6 +77,17 @@ Code is [GPL-3.0-or-later](LICENSE). Preserve the original source and notices; t
 
 An unofficial fan companion, independent of Nintendo, AYN, Peanuts Native and Eden Duo. A compatible copy of BOTW is required.
 
-## more companions
+## More Companions
 
 [Snap Companion](https://github.com/gbppimentel-dev/snap-companion) · [Underworld Companion](https://github.com/gbppimentel-dev/underworld-companion) · [New Eridu Companion](https://github.com/gbppimentel-dev/new-eridu-companion)
+
+## Repository Guide
+
+| Path | Purpose |
+| --- | --- |
+| [native-mod/](native-mod/) | Native companion module and pinned source contract |
+| [native-migration/](native-migration/) | DS mod packaging and migration tooling |
+| [docs/SETUP.md](docs/SETUP.md) | Installation, backups and rollback |
+| [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md) | Supported configuration and known limits |
+| [docs/BUILDING.md](docs/BUILDING.md) | Build requirements and packaging instructions |
+| [fork.json](fork.json), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Upstream provenance and separate asset rights |
