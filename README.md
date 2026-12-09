@@ -95,3 +95,7 @@ This unofficial fan project is independent of Nintendo, AYN, Peanuts Native and 
 ## More Side Projects
 
 [Snap Companion](https://github.com/gbppimentel-dev/snap-companion) · [Underworld Companion](https://github.com/gbppimentel-dev/underworld-companion) · [New Eridu Companion](https://github.com/gbppimentel-dev/new-eridu-companion) · [GBA-Duo BN6 PET Packs](https://github.com/gbppimentel-dev/gbaduo-bn6-pet-packs)
+
+## AI-Assisted Development
+
+I use AI agents and coding assistants to help build, debug, and document parts of this project. My workflow includes setting requirements, providing context and prompts, reviewing changes, and iterating on the results. Existing upstream and third-party credits still apply.
